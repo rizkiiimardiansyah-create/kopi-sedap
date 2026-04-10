@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Kopi Sedap</title>
+
+    <!-- fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,300;0,400;0,700;1,700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!--feather icons  -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!-- my styles -->
+
+    <link rel="stylesheet" href="css/style.css" />
+
+    <!-- AlpineJS -->
+    <script
+      defer
+      src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js"
+    ></script>
+
+    <!-- App -->
+    <script src="src/app.js"></script>
+  </head>
+
+  <body>
+    <!-- navbar start -->
+    <nav class="navbar">
+      <a href="#" class="navbar-logo">Kopi<span>Sedap</span>.</a>
+
+      <div class="navbar-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">Menu</a>
+        <a href="#products">Produk</a>
+        <a href="#contact">Contact</a>
+      </div>
+
+      <div class="navbar_extra">
+        <a href="#" id="search-button"><i data-feather="search"></i></a>
+        <a href="#" id="shopping-cart-button"
+          ><i data-feather="shopping-cart"></i
+        ></a>
+        <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+      </div>
+
+      <!-- Search Form Start -->
+      <div class="search-form">
+        <input type="search" id="search-box" placeholder="search here..." />
+        <label for="search-box"><i data-feather="search"></i></label>
+      </div>
+      <!-- Search Form End -->
+
+      <!-- shopping cart start -->
+      <div class="shopping-cart">
+        <div class="cart-item">
+          <img src="img/products/1.jpg.jpg" alt="product 1" />
+          <div class="item-detail">
+            <h3>Product 1</h3>
+            <div class="item-price">IDR 30.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img src="img/products/1.jpg.jpg" alt="product 1" />
+          <div class="item-detail">
+            <h3>Product 1</h3>
+            <div class="item-price">IDR 30.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+        <div class="cart-item">
+          <img src="img/products/1.jpg.jpg" alt="product 1" />
+          <div class="item-detail">
+            <h3>Product 1</h3>
+            <div class="item-price">IDR 30.000</div>
+          </div>
+          <i data-feather="trash-2" class="remove-item"></i>
+        </div>
+      </div>
+      <!-- shopping cart end -->
+    </nav>
+
+    <!-- navbar end -->
+
+    <!-- hero section start -->
+    <section class="hero" id="home">
+      <main class="content">
+        <h1>Mari Nikmati Secangkir <span>Kopi</span></h1>
+        <p>Satu tegukan, sejuta inspirasi. kopi terbaik ada disini.</p>
+        <a href="#" class="cta">Beli Sekarang</a>
+      </main>
+    </section>
+    <!-- hero section end -->
+
+    <!-- about section start -->
+    <section id="about" class="about">
+      <h2><span>Tentang</span> Kami</h2>
+
+      <div class="row">
+        <div class="about-img">
+          <img src="img/tentang-kami.jpg.jpg" alt="Tentang Kami" />
+        </div>
+        <div class="content">
+          <h3>kenapa memilih kopi kami?</h3>
+          <p>
+            Kami bermitra langsung dengan perkebunan terpilih, memastikan hanya
+            biji kopi terbaik yang kaya rasa dan berkualitas tinggi yang sampai
+            ke tangan kami. Proses pemilihan ini bukan sekadar tugas, melainkan
+            sebuah komitmen untuk menghadirkan esensi kopi yang sesungguhnya ke
+            dalam cangkir Anda.
+          </p>
+          <p>
+            Lebih dari sekadar minuman, kopi kami adalah jembatan menuju
+            momen-momen berharga. Baik Anda mencari semangat untuk memulai hari,
+            teman setia saat bekerja, atau jeda relaksasi di tengah kesibukan,
+            kami hadir untuk melengkapinya. Dengan memilih kopi kami, Anda tidak
+            hanya mendapatkan produk berkualitas, tetapi juga menjadi bagian
+            dari cerita yang menghargai dedikasi, kualitas, dan pengalaman
+            autentik. Kami bangga menyajikan kopi yang tidak hanya memuaskan
+            dahaga, tetapi juga memanjakan indra dan jiwa Anda.
+          </p>
+        </div>
+      </div>
+    </section>
+    <!-- about section end -->
+
+    <!-- menu section start -->
+    <section id="menu" class="menu">
+      <h2><span>Menu</span> Kami</h2>
+      <p>
+        Temukan berbagai pilihan kopi lezat yang siap memanjakan lidah Anda.
+      </p>
+
+      <div class="row">
+        <div class="menu-card">
+          <img src="img/menu/1.jpg.jpg" alt="Espresso" class="menu-card-img" />
+          <h3 class="menu-card-title">- espresso -</h3>
+          <p class="menu-card-price">IDR 25.000</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/2.jpg.png"
+            alt="Ammericano"
+            class="menu-card-img"
+          />
+          <h3 class="menu-card-title">- Ammericano -</h3>
+          <p class="menu-card-price">IDR 10.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/3.jpg.jpg" alt="Latte" class="menu-card-img" />
+          <h3 class="menu-card-title">- Latte -</h3>
+          <p class="menu-card-price">IDR 20.000</p>
+        </div>
+        <div class="menu-card">
+          <img src="img/menu/4.jpg.jpg" alt="cappucino" class="menu-card-img" />
+          <h3 class="menu-card-title">- cappucino -</h3>
+          <p class="menu-card-price">IDR 15.000</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/5.jpg.jpg"
+            alt="Long Black"
+            class="menu-card-img"
+          />
+          <h3 class="menu-card-title">- Long Black -</h3>
+          <p class="menu-card-price">IDR 17.000</p>
+        </div>
+        <div class="menu-card">
+          <img
+            src="img/menu/6.jpg.jpg"
+            alt="Susu Gula Aren"
+            class="menu-card-img"
+          />
+          <h3 class="menu-card-title">- Susu Gula Aren-</h3>
+          <p class="menu-card-price">IDR 15.000</p>
+        </div>
+      </div>
+    </section>
+    <!-- menu section end -->
+
+    <!-- products section start -->
+    <section class="products" id="products">
+      <h2><span>Produk unggulan</span> kami</h2>
+      <p>
+        Produk unggulan kami menghadirkan kualitas terbaik, inovatif,
+        terpercaya, dan menjadi pilihan utama pelanggan. Dirancang dengan
+        standar tinggi untuk memberikan kepuasan maksimal dan pengalaman terbaik
+        bagi Anda.
+      </p>
+
+      <div class="row">
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"
+              ><i data-feather="eye"></i
+            ></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/1.jpg.jpg" alt="product 1" />
+          </div>
+          <div class="product-content">
+            <h3>Coffe Beans 1</h3>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 50.000 <span>IDR 75.000</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"
+              ><i data-feather="eye"></i
+            ></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/2.jpg.jpg" alt="product 1" />
+          </div>
+          <div class="product-content">
+            <h3>Coffe Beans 1</h3>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 30.000 <span>IDR 55.000</span></div>
+          </div>
+        </div>
+        <div class="product-card">
+          <div class="product-icons">
+            <a href="#"><i data-feather="shopping-cart"></i></a>
+            <a href="#" class="item-detail-button"
+              ><i data-feather="eye"></i
+            ></a>
+          </div>
+          <div class="product-image">
+            <img src="img/products/4.jpg.jpg" alt="product 1" />
+          </div>
+          <div class="product-content">
+            <h3>Coffe Beans 1</h3>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star"></i>
+              <i data-feather="star"></i>
+            </div>
+            <div class="product-price">IDR 33.000 <span>IDR 66.000</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- products section end -->
+
+    <!-- contact section start -->
+    <section id="contact" class="contact">
+      <h2><span>Kontak</span> Kami</h2>
+      <p>
+        kontak kami untuk informasi lebih lanjut atau pertanyaan seputar produk
+        dan layanan kami. Kami siap membantu Anda dengan segala kebutuhan kopi
+        Anda.
+      </p>
+
+      <div class="row">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d1400.3055848709475!2d107.63566339483003!3d-6.930906253058604!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e68e8771584c7e7%3A0x280f0e4cff824a97!2sFakultas%20Ekonomi%20dan%20Bisnis%20Universitas%20Winaya%20Mukti!5e0!3m2!1sid!2sid!4v1775737178980!5m2!1sid!2sid"
+          allowfullscreen=""
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"
+          class="map"
+        ></iframe>
+
+        <form action="">
+          <div class="input-grup">
+            <i data-feather="user"></i>
+            <input type="text" placeholder="nama" />
+          </div>
+          <div class="input-grup">
+            <i data-feather="mail"></i>
+            <input type="text" placeholder="email" />
+          </div>
+          <div class="input-grup">
+            <i data-feather="phone"></i>
+            <input type="text" placeholder="no hp" />
+          </div>
+          <button type="submit" class="btn">kirim pesan</button>
+        </form>
+      </div>
+    </section>
+    <!-- contact section end -->
+
+    <!-- footer start -->
+    <footer>
+      <div class="socials">
+        <a href="#"><i data-feather="instagram"></i></a>
+        <a href="#"><i data-feather="twitter"></i></a>
+        <a href="#"><i data-feather="facebook"></i></a>
+      </div>
+
+      <div class="links">
+        <a href="#home">Home</a>
+        <a href="#about">Tentang Kami</a>
+        <a href="#menu">menu</a>
+        <a href="#contact">Kontak</a>
+      </div>
+
+      <div class="credit">
+        <p>Created by <a href="">ManajemenE</a>. | &copy; 2026.</p>
+      </div>
+    </footer>
+    <!-- footer end-->
+
+    <!-- Modal Box Item Detail Start -->
+    <div class="modal" id="item-detail-modal">
+      <div class="modal-container">
+        <a href="#" class="close-icon"><i data-feather="x"></i></a>
+        <div class="modal-content">
+          <img src="img/products/1.jpg.jpg" alt="product 1" />
+          <div class="product-content">
+            <h3>Product 1</h3>
+            <p>
+              Lorem ipsum, dolor sit amet consectetur adipisicing elit. Ullam,
+              odit cupiditate quam exercitationem veritatis provident nemo illum
+              facere debitis asperiores in officia numquam rem officiis?
+            </p>
+            <div class="product-stars">
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+              <i data-feather="star" class="star-full"></i>
+            </div>
+            <div class="product-price">IDR 30.000 <span>IDR 55.000</span></div>
+            <a href="#"
+              ><i data-feather="shopping-cart"></i> <span>add to cart</span></a
+            >
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Modal Box Item Detail End -->
+
+    <!-- feather icons -->
+    <script>
+      feather.replace();
+    </script>
+
+    <!-- my javascript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
